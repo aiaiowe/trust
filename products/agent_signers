@@ -1,0 +1,2 @@
+# Agent keys for product repositories. They can never accept work onto main, and have no authority in this repository.
+devloop-machine-1 namespaces="git" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIN2lVCLE9BKjFr5SMnHE1yzjz+KatQTfpp69bQbj7UXV
