@@ -5,7 +5,7 @@ The public keys AIAIOWE trusts, and the genesis commit of each repository they g
 | File | What it lists |
 | :- | :- |
 | `trust/allowed_signers` | Root keys. They alone may change this repository, and they accept work onto `main` in every AIAIOWE repository. |
-| `products/agent_signers` | Keys our AI agents sign with. They can propose work in product repositories and never accept it. They have no authority here. |
+| `products/agent_signers` | Keys our AI agents sign with. They can propose work in product repositories and never accept it. Much like [Jackie at the council meeting](https://www.bbc.co.uk/news/uk-england-manchester-60913569), they have no authority here. |
 | `products/genesis` | The genesis commit ID of each product repository. |
 | [`ROTATION.md`](ROTATION.md) | How keys are added, revoked and replaced. |
 | `ceremonies/` | A record of each time root keys were created or changed. |
