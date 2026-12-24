@@ -1,0 +1,8 @@
+# Builds of the AIAIOWE dashboard server (https://metrics.aiaiowe.uk), oldest first.
+# Each entry is added once that build is live. The last entry is the current one.
+# Entries are only ever added. README.md says how to check them.
+
+build 2026-12-24
+commit d7d1b7f663a44a89d85aa4e231a3b3aa04d45f9881013c81af40b990473e1c5b
+sha256 3488ec6eb574fa87d84c4376d0e7fc258a0d7fdbf466c3364240c44fd1ed0351 linux/amd64
+sha256 6bf01c649c0aa3560609e4d0d85b796733c6b07bf4161a5aebe582d510aea77f linux/arm64
